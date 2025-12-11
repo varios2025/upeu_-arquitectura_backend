@@ -1,0 +1,21 @@
+{
+    "userId": "3bdb65f4-53c7-4a92-b14a-b9aa234c3734",
+    "modules": [
+        {
+            "code": "",
+            "name": "Contabilidad",
+            "assigned": true,
+            "id": 1,
+            "userModuleId": 3,
+            "actions": [
+                {
+                    "id": 1,
+                    "name": "write",
+                    "description": "Crear nuevos registros",
+                    "assigned": false,
+                    "userModuleActionId": null
+                }
+            ]
+        }
+    ]
+}
